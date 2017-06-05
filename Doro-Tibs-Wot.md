@@ -2,7 +2,7 @@
   <tr><td>Servings</td><td>4</td></tr>
 </table>
 
-<img href="https://roypur.github.io/food-recipes/img/doro-tibs.jpg"></img>
+[[https://roypur.github.io/food-recipes/img/doro-tibs.jpg|alt=Doro Tibs Wot]]
 
 ### Ingredients
 
