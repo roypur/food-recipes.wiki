@@ -1,1 +1,1 @@
-Welcome to the food-recipes wiki!
+This is where you can find my favorite recipes.
