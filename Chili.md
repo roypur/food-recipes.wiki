@@ -1,6 +1,5 @@
 <table>
   <tr><td>Servings</td><td>4</td></tr>
-  <tr><td>Units</td><td>US</td></tr>
 </table>
 
 + 1 lb ground venison or 1 lb ground beef or 1 lb ground turkey
