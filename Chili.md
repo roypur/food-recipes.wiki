@@ -22,3 +22,6 @@
 + Drain excess grease and add tomatoes, seasonings, and water, bring to a boil.
 + Add beans, cover and simmer 1-2 hours.
 + Serve with toppings.
+
+
+Based on [this recipe](http://www.food.com/recipe/award-winning-chili-105865)
