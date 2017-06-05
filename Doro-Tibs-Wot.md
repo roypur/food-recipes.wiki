@@ -2,6 +2,8 @@
   <tr><td>Servings</td><td>4</td></tr>
 </table>
 
+<img href="https://roypur.github.io/food-recipes/img/doro-tibs.jpg"></img>
+
 ### Ingredients
 
 + 2 large or 3 small chicken breast fillets
@@ -9,7 +11,9 @@
 + ¼ cup red wine or t’ej
 + ¾ to 1 tablespoon berbere, to taste
 + 2 jalapeños, seeded and cut into slices
-+ 4 tablespoons olive oil
++ 4 tablespoons niter kibbee (spiced clarified butter) or olive oil
+
+### Directions
 
 + Cut the chicken into bite-sized pieces.
 
@@ -22,3 +26,5 @@
 + Add the chicken and stir the mixture, then let it cook for a few minutes until the chicken begins to turn white on the outside. Slowly add ½ to ¾ cups of water, bring it just to a boil, and reduce the heat. Finally, add the sliced jalapeños.
 
 + Let it all simmer until the liquid is almost cooked off and the doro tibs remain in a thick red sauce, about 15 to 20 minutes.
+
+Recipe from [ethiopianfood.wordpress.com](https://ethiopianfood.wordpress.com/recipes/)
