@@ -11,7 +11,7 @@ You can use all purpose flour instead of the bread flour that is called for in t
 Cup measurements can vary depending on how you are scooping the flour (we fluff the flour, lightly scoop it, and level with a knife). So I recommend using a kitchen scale to measure out the flour amounts by weight. This is the only way you'll get a consistently accurate measurement.
 
 ### Ingredients
-- 1 1/2 cups (355 ml) warm water (105°F-115°F)
+- 1 1/2 cups (355 ml) warm water 40&deg;C
 - 1 package (2 1/4 teaspoons) of active dry yeast
 - 3 3/4 cups (490 g) bread flour
 - 2 Tbsp olive oil (omit if cooking pizza in a wood-fired pizza oven)
@@ -45,6 +45,6 @@ Thaw the pizza dough in the refrigerator overnight or for 5 to 6 hours. Then let
 ### Preparing the pizzas
 1. Preheat the oven to max temperature
 2. Bake the pizza dough for 5 minutes
-3. Reduce the temperature to 120C
+3. Reduce the temperature to 120&deg;C
 4. Add toppings to the pizza.
 5. Bake the pizza for 15 minutes.
