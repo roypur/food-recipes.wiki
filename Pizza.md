@@ -10,9 +10,7 @@ You can use all purpose flour instead of the bread flour that is called for in t
 
 Cup measurements can vary depending on how you are scooping the flour (we fluff the flour, lightly scoop it, and level with a knife). So I recommend using a kitchen scale to measure out the flour amounts by weight. This is the only way you'll get a consistently accurate measurement.
 
-INGREDIENTS
-Pizza Dough: Makes enough dough for two 10-12 inch pizzas
-
+### Ingredients
 - 1 1/2 cups (355 ml) warm water (105°F-115°F)
 - 1 package (2 1/4 teaspoons) of active dry yeast
 - 3 3/4 cups (490 g) bread flour
