@@ -45,6 +45,6 @@ Thaw the pizza dough in the refrigerator overnight or for 5 to 6 hours. Then let
 ### Preparing the pizzas
 1. Preheat the oven to max temperature
 2. Bake the pizza dough for 5 minutes
-3. Reduce the temperature to 120&deg;C
+3. Reduce the temperature to 220&deg;C
 4. Add toppings to the pizza.
 5. Bake the pizza for 15 minutes.
